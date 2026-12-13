@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SANNA — Studio Ceramics</title>
+<meta name="description" content="SANNA is a demo storefront for a fictional small-batch ceramics studio. Browse the collection, add to a working cart and complete a demo checkout.">
+<meta name="theme-color" content="#F2EDE4">
+<meta property="og:title" content="SANNA — Studio Ceramics (demo store)">
+<meta property="og:description" content="A working storefront demo: catalogue, variants, cart and checkout. Fictional brand, no real payments.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314130F'/%3E%3Cpath d='M16 7c3.6 0 5.4 2.8 5.4 6.4 0 5.4-2.7 11.6-5.4 11.6s-5.4-6.2-5.4-11.6C10.6 9.8 12.4 7 16 7z' fill='%23F2EDE4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+
+<div class="demobar" role="note">
+  <span class="demobar__dot" aria-hidden="true"></span>
+  <span><strong>Demo store.</strong> Fictional brand, sample catalogue. No real payments are taken.</span>
+</div>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="#/" aria-label="SANNA home">
+      <span class="brand__word">SANNA</span>
+      <span class="brand__sub">Studio Ceramics</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/shop">Shop</a>
+      <a href="#/shop?c=Cups">Cups</a>
+      <a href="#/shop?c=Vessels">Vessels</a>
+      <a href="#/studio">Studio</a>
+    </nav>
+    <button class="cartbtn" data-goto="#/cart" aria-label="Open bag">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="19" height="19"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9.5 8V6.5a2.5 2.5 0 0 1 5 0V8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      <span class="cartbtn__label">Bag</span>
+      <span class="cartbtn__count" id="cartCount" aria-live="polite">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand__word">SANNA</span>
+        <p>Small-batch stoneware for the everyday table. Thrown, trimmed and glazed by hand in a two-person studio.</p>
+      </div>
+      <div>
+        <h3 class="micro">Shop</h3>
+        <ul><li><a href="#/shop">All pieces</a></li><li><a href="#/shop?c=Cups">Cups</a></li><li><a href="#/shop?c=Table">Table</a></li><li><a href="#/shop?c=Vessels">Vessels</a></li></ul>
+      </div>
+      <div>
+        <h3 class="micro">Studio</h3>
+        <ul><li><a href="#/studio">Our story</a></li><li><a href="#/studio">Materials</a></li><li><a href="#/studio">Care guide</a></li></ul>
+      </div>
+      <div>
+        <h3 class="micro">Help</h3>
+        <ul><li><a href="#/studio">Shipping</a></li><li><a href="#/studio">Returns</a></li><li><a href="#/cart">Your bag</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <p><strong>This is a demo build.</strong> SANNA is a fictional brand made for a portfolio piece. The catalogue, stock levels and orders are sample data, and the checkout is a simulation — no card is charged and no email is sent.</p>
+      <div class="foot-meta">
+        <span>© 2026 SANNA (demo)</span>
+        <button class="linkish" data-reset>Reset demo data</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
